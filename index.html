@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 FAA A&amp;P Oral &amp; Practical (FAA-S-ACS-1) Study Guide &amp; AKTR Calculator</title>
+  <meta name="description" content="Open-source 2026 FAA-S-ACS-1 A&amp;P mechanic Oral &amp; Practical (O&amp;P) study guide: exact MTG oral question count formula, top 15 DME oral traps, 62 practical bench verbal checks, and Military 8610-2 guide." />
+  <link rel="canonical" href="https://coderyang123321.github.io/faa-ap-oral-practical-study-guide/" />
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --ink: #171717;
+      --muted: #525252;
+      --line: #e5e2dc;
+      --accent: #c2410c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 12px; }
+    h2 { font-size: 1.35rem; margin: 36px 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin: 18px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .tile {
+      display: block;
+      background: #fffdfb;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+      color: var(--ink);
+    }
+    .tile strong { display: block; color: var(--accent); margin-bottom: 4px; }
+    .tile span { font-size: 0.9rem; color: var(--muted); }
+    code {
+      background: #f1efe9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      color: #1c1917;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th { background: #f3f1ec; color: var(--ink); font-weight: 600; }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p style="font-size:0.85rem;font-weight:600;color:var(--accent);margin:0 0 6px;">OPEN AVIATION MAINTENANCE REFERENCE · FAA-S-ACS-1</p>
+      <h1>2026 FAA A&amp;P Oral &amp; Practical (O&amp;P) Study Guide</h1>
+      <p>
+        A concise, citation-backed technical reference for U.S. FAA Airframe &amp; Powerplant (<code>A&amp;P</code>) candidates preparing for their Designated Mechanic Examiner (<code>DME</code>) Oral &amp; Practical checkride under <strong>FAA-S-ACS-1</strong>, <code>FAA-H-8083-30B/31B/32B</code>, <code>AC 43.13-1B</code>, and <code>14 CFR Parts 21, 39, 43, 65 &amp; 91</code>.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2 style="margin-top:0;border:none;padding:0;">Interactive Free Tools &amp; Full 2026 Code Banks</h2>
+      <div class="grid">
+        <a class="tile" href="https://aporaltest.com/oral-exam-calculator">
+          <strong>AKTR Oral Exam Calculator →</strong>
+          <span>Paste missed PSI written codes to calculate your exact section oral length &amp; 70% pass bar.</span>
+        </a>
+        <a class="tile" href="https://aporaltest.com/practical-verbal-questions">
+          <strong>All 62 Practical Bench Verbal Checks →</strong>
+          <span>Every mandatory verbal check asked across all 31 General, Airframe &amp; Powerplant shop areas.</span>
+        </a>
+        <a class="tile" href="https://aporaltest.com/8610-2-ap-oral-prep">
+          <strong>Military &amp; FAA Form 8610-2 Guide →</strong>
+          <span>JSAMTCC / FSDO experience-route guide covering civilian GA oral gaps (pistons, magnetos, 14 CFR).</span>
+        </a>
+        <a class="tile" href="https://aporaltest.com/study-guide">
+          <strong>Printable 1-Page 14 CFR Trap Sheet →</strong>
+          <span>High-yield numbers, rivet decode specs, hydraulic seals &amp; logbook rules for exam-week review.</span>
+        </a>
+        <a class="tile" href="https://aporaltest.com/general-oral-questions">
+          <strong>General Oral Questions (AM.I) →</strong>
+          <span>Regulations, privileges, Weight &amp; Balance, electricity, fluid lines &amp; NDT.</span>
+        </a>
+        <a class="tile" href="https://aporaltest.com/airframe-oral-questions">
+          <strong>Airframe Oral Questions (AM.II) →</strong>
+          <span>Sheet metal rivet layout, hydraulic brakes, landing gear, flight controls &amp; avionics.</span>
+        </a>
+        <a class="tile" href="https://aporaltest.com/powerplant-oral-questions">
+          <strong>Powerplant Oral Questions (AM.III) →</strong>
+          <span>Magneto P-lead safety, turbine EGT/EPR, fuel metering, ignition &amp; constant-speed props.</span>
+        </a>
+        <a class="tile" href="https://aporaltest.com/">
+          <strong>APOralTest Voice Mock DME →</strong>
+          <span>Rehearse your missed AKTR codes out loud with strict examiner follow-ups before checkride day.</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>1. Exact FAA-S-ACS-1 Oral Question Count Formula</h2>
+      <p>
+        Under <strong>FAA-S-ACS-1</strong>, the FAA Mechanic Test Generator (<code>MTG</code>) builds each rating section's closed-book oral exam deterministically from your PSI Airman Knowledge Test Report (<code>AKTR</code>):
+      </p>
+      <div class="card">
+        <strong>Section Oral Questions = 4 Baseline Questions + 1 Mandatory Question per Distinct Missed AKTR Code</strong>
+        <ul>
+          <li>Even a 100% written score gets <strong>4 baseline oral questions</strong> per rating (must pass at least 3 of 4).</li>
+          <li>Minimum passing score is <strong>70% per section</strong> (rounded up).</li>
+          <li>Repeated missed codes on your written exam are deduplicated to one mandatory oral item per unique code.</li>
+          <li>Hands-on practical projects are open-book, except for <strong>2 mandatory verbal questions per shop project</strong> (62 total across 31 areas).</li>
+        </ul>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Distinct Missed AKTR Codes</th>
+            <th>Total Oral Questions</th>
+            <th>Minimum Correct (70%)</th>
+            <th>Max Allowed Misses</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>0</td><td>4</td><td>3</td><td>1</td></tr>
+          <tr><td>4</td><td>8</td><td>6</td><td>2</td></tr>
+          <tr><td>8</td><td>12</td><td>9</td><td>3</td></tr>
+          <tr><td>12</td><td>16</td><td>12</td><td>4</td></tr>
+          <tr><td>16</td><td>20</td><td>14</td><td>6</td></tr>
+          <tr><td>20</td><td>24</td><td>17</td><td>7</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. High-Frequency DME Oral &amp; Bench Verbal Traps</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Topic / Citation</th>
+            <th>Exact DME Trap</th>
+            <th>Standard FAA Answer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>14 CFR § 91.417</strong></td>
+            <td>Who must retain aircraft maintenance records?</td>
+            <td>The <strong>aircraft owner or operator</strong> (not the mechanic; the mechanic signs under <code>§ 43.9</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>14 CFR § 21.181</strong></td>
+            <td>When does FAA Form 8100-2 expire?</td>
+            <td><strong>Indefinitely valid</strong> while maintained per Parts 43 &amp; 91 and U.S.-registered (not every 12 months).</td>
+          </tr>
+          <tr>
+            <td><strong>14 CFR § 65.81 / § 65.95</strong></td>
+            <td>100-hour vs. Annual inspection authority?</td>
+            <td><strong>A&amp;P</strong> can approve 100-hour; <strong>IA</strong> required for Annual inspection and major repair/alteration return to service.</td>
+          </tr>
+          <tr>
+            <td><strong>AC 43.13-1B</strong></td>
+            <td>Decode <code>AN470AD5-6</code> &amp; rivet layout</td>
+            <td>Universal head, 2117-T4 alloy, <code>5/32"</code> dia, <code>6/16"</code> under-head length. <code>2D</code> min edge distance, <code>3D</code> min pitch, <code>1.5D × 0.5D</code> bucktail.</td>
+          </tr>
+          <tr>
+            <td><strong>AM.II.E.S10</strong></td>
+            <td>Spongy brakes &amp; hydraulic seal compatibility</td>
+            <td>Trapped air — bleed <strong>bottom-to-top</strong>. <code>MIL-PRF-5606</code> = Buna-N/Neoprene; <code>Skydrol</code> = EPR/Butyl.</td>
+          </tr>
+          <tr>
+            <td><strong>AC 43.13-1B Ch. 9</strong></td>
+            <td>AN rigid flare angle &amp; rigid vs. flex sizing</td>
+            <td><strong>37° AN flare</strong> (never 45° automotive). Rigid tubing = <strong>OD</strong> in <code>1/16"</code>; flex hose = <strong>ID</strong> in <code>1/16"</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>AM.III.F.K10</strong></td>
+            <td>Broken magneto P-lead &amp; zero run-up mag drop</td>
+            <td>Open P-lead leaves magneto <strong>HOT</strong>. Zero drop on BOTH → LEFT means <strong>RIGHT</strong> mag is ungrounded; shut down via <strong>idle cutoff</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>FAA-H-8083-32B</strong></td>
+            <td>Fouled axial-flow turbine compressor</td>
+            <td>Airflow drops, <strong>EPR drops</strong>, <strong>RPM drops</strong>, and <strong>EGT rises</strong> risking hot-section damage.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <p>
+        Repository source: <a href="https://github.com/coderyang123321/faa-ap-oral-practical-study-guide">github.com/coderyang123321/faa-ap-oral-practical-study-guide</a> ·
+        Interactive voice simulator &amp; full 1,184-code FAA-S-ACS-1 index: <a href="https://aporaltest.com">APOralTest.com</a>.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
