@@ -78,6 +78,22 @@ Most A&P candidates score 85–95% on Prepware multiple-choice tests and still f
 
 ---
 
+## 4. Free 2026 `FAA-S-ACS-1` Flashcard Decks (Anki · Quizlet · Knowt) & Visual Cheat Sheets
+
+All 222 high-yield oral and practical bench verbal flashcards below are free, public, and tagged by exact `FAA-S-ACS-1` code with `14 CFR` / `FAA-H-8083` citations:
+
+| Deck | Cards | Direct Anki `.apkg` | AnkiWeb Shared Deck | Quizlet | Knowt |
+|---|---:|---|---|---|---|
+| **General Oral — Top 50 DME Traps** | 50 | [Download `.apkg`](https://aporaltest.com/anki/01_faa_ap_general_oral_top50.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1064218540) | [Quizlet](https://quizlet.com/1250525613/2026-faa-s-acs-1-ap-general-oral-exam-top-50-dme-traps-flash-cards/) | [Knowt](https://knowt.com/flashcards/275783b3-7c07-4a25-98e0-a2c0fcd50329) |
+| **Airframe Oral — Top 55 DME Traps** | 55 | [Download `.apkg`](https://aporaltest.com/anki/02_faa_ap_airframe_oral_top55.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1992472778) | [Quizlet](https://quizlet.com/1250526009/2026-faa-s-acs-1-ap-airframe-oral-exam-top-55-dme-traps-flash-cards/) | [Knowt](https://knowt.com/flashcards/5cec9197-7da9-4ecb-8822-605c26512946) |
+| **Powerplant Oral — Top 55 DME Traps** | 55 | [Download `.apkg`](https://aporaltest.com/anki/03_faa_ap_powerplant_oral_top55.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/431969944) | [Quizlet](https://quizlet.com/1250526007/2026-faa-s-acs-1-ap-powerplant-oral-exam-top-55-dme-traps-flash-cards/) | [Knowt](https://knowt.com/flashcards/d9a4c02e-f9b5-4d12-99dc-843d6cdb7dd7) |
+| **Practical Bench Verbal — All 62 Checks** | 62 | [Download `.apkg`](https://aporaltest.com/anki/04_faa_ap_62_practical_bench_verbal.apkg) | [AnkiWeb](https://ankiweb.net/shared/info/1378338681) | [Quizlet](https://quizlet.com/1250526555/2026-faa-s-acs-1-ap-practical-project-verbal-questions-all-62-shop-bench-checks-flash-cards/) | [Knowt](https://knowt.com/flashcards/14406012-b343-47e0-beda-674e30d06015) |
+
+- **Visual 2026 A&P O&P Cheat Sheets (Pinterest Board)**: https://www.pinterest.com/yhq98111/2026-faa-ap-op-cheat-sheets-faa-s-acs-1/
+- **Full Printable Trap Sheet + Direct `.apkg` Downloads**: https://aporaltest.com/study-guide
+
+---
+
 ## Official FAA Source Documents
 - `FAA-S-ACS-1`: Aviation Mechanic General, Airframe, and Powerplant Airman Certification Standards
 - `FAA-H-8083-30B`: Aviation Maintenance Technician Handbook — General
